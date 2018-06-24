@@ -41,7 +41,8 @@ RDD
 Dataframe[Resilient Distributed dataset]
 
 1) Spark is lazy loading
-2) Transformation and action
+2) Transformation 
+3) action
 
 
 
