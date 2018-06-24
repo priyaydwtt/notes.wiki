@@ -17,4 +17,16 @@ Apache Flume  - broker(messaging)
 Spark -  ETL/machine learning/realtime/batch processing
 
 
+Data Source
+-----------
+
+
+Source
+mobile app
+web app
+or others
+
+
+
+
 
