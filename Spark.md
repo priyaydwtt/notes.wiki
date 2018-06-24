@@ -7,7 +7,7 @@ Big data Tools
 
 
 
-Apache Hire - SQL /Datwarehouse/ETL
+Apache Hive - SQL /Datwarehouse/ETL
 Apache pig - ETL/scripting
 Apache Mahout - Machine learning /collaborative filtering
 Apache Oozie - Scheduler
@@ -26,6 +26,14 @@ mobile app
 web app
 or others
 
+Spark
+-----
+
+RDD
+Dataframe[Resilient Distributed dataset]
+
+1) Spark is lazy loading
+2) Transformation and action
 
 
 
