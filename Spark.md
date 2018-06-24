@@ -47,6 +47,14 @@ Dataframe[Resilient Distributed dataset]
 
 map w ecant see the value when we reduce we cn see the value
 
+Pyspark windows requirement
+---------------------------
+
+1) Java
+2) Spark built with Hadoop
+3) win-utils of Hadoop
+
+
 
 
 
