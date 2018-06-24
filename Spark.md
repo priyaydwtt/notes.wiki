@@ -37,8 +37,9 @@ or others
 Spark
 -----
 
-RDD
-Dataframe[Resilient Distributed dataset]
+1) RDD [Resilient Distributed dataset]
+
+2) Dataframe
 
 1) Spark is lazy loading
 2) Transformation - reading file, map
