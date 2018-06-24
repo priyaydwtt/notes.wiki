@@ -45,5 +45,8 @@ Dataframe[Resilient Distributed dataset]
 3) action - writing file, resuce
 
 
+map w ecant see the value when we reduce we cn see the value
+
+
 
 
